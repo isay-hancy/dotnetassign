@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "dotnetassign": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
